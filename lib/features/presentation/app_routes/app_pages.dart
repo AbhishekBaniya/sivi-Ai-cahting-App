@@ -1,7 +1,10 @@
 import 'package:get/get.dart';
+import 'package:mini_chat/features/presentation/pages/auths/login_screen.dart';
+import 'package:mini_chat/features/presentation/pages/auths/registration_screen.dart';
 import 'package:mini_chat/features/presentation/pages/chats/chats_screen.dart';
 
 import '../bindings/app_binding.dart';
+import '../pages/dashbaord/dashboard_screen.dart';
 import '../pages/portfolio_screen.dart';
 import 'app_routes.dart';
 
@@ -20,6 +23,33 @@ class AppPages {
       title: AppRoutes.chatScreen,
       name: AppRoutes.chatScreen,
       page: () => ChatsScreen(),
+      binding: AppBindings(),
+      preventDuplicates: true,
+      popGesture: true,
+      maintainState: true,
+    ),
+    GetPage(
+      title: AppRoutes.login,
+      name: AppRoutes.login,
+      page: () => LoginScreen(),
+      binding: AppBindings(),
+      preventDuplicates: true,
+      popGesture: true,
+      maintainState: true,
+    ),
+    GetPage(
+      title: AppRoutes.registration,
+      name: AppRoutes.registration,
+      page: () => RegistrationScreen(),
+      binding: AppBindings(),
+      preventDuplicates: true,
+      popGesture: true,
+      maintainState: true,
+    ),
+    GetPage(
+      title: AppRoutes.dashBoard,
+      name: AppRoutes.dashBoard,
+      page: () => DashboardScreen(),
       binding: AppBindings(),
       preventDuplicates: true,
       popGesture: true,

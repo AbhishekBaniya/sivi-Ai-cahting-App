@@ -61,6 +61,7 @@ dependencies:
   firebase_messaging:
   uuid:
   shared_preferences:
+  geolocator:
 
 dev_dependencies:
   flutter_test:

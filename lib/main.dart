@@ -1,8 +1,6 @@
 //import 'package:firebase_core/firebase_core.dart';
 //import 'package:portfolio/config/firebase_options.dart';
 
-import 'package:firebase_core/firebase_core.dart';
-
 import 'config/res/strings.dart';
 import 'config/res/theme.dart';
 import 'core/utils/bool_manager.dart';
@@ -13,11 +11,10 @@ import 'features/presentation/app_routes/app_navigation_tracer.dart';
 import 'features/presentation/app_routes/app_pages.dart';
 import 'features/presentation/app_routes/app_routes.dart';
 import 'features/presentation/bindings/app_binding.dart';
-import 'firebase_options.dart';
 
 void main() async {
   WidgetsFlutterBinding.ensureInitialized();
-  await Firebase.initializeApp(options: DefaultFirebaseOptions.currentPlatform);
+  //await Firebase.initializeApp(options: DefaultFirebaseOptions.currentPlatform);
 
   /*final uid = await LocalUserService.getUserId();
   final name = await LocalUserService.getName();
@@ -70,7 +67,7 @@ class MyApp extends StatelessWidget {
       navigatorObservers: [NavigationTracer()],
       // Set the observer here
       title: Strings.appName,
-      initialRoute: AppRoutes.home,
+      initialRoute: AppRoutes.login,
       //home: LoginScreen(),
     );
   }

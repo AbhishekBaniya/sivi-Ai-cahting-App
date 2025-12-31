@@ -1,13 +1,15 @@
 import 'dart:developer';
 
 import 'package:get/get.dart';
+import 'package:mini_chat/features/presentation/controller/auth/login_controller.dart';
+import 'package:mini_chat/features/presentation/controller/auth/registration_controller.dart';
 
 import '../../../config/res/colors.dart';
 import '../../../core/network/dio_client.dart';
-import '../../../core/utils/services/presence_services.dart';
 import '../../data/data_source/remote_data_source/portfolio_remote_data_source.dart';
 import '../../data/repositories/portfolio_repository_impl.dart';
 import '../../domain/usecases/get_portfolio.dart';
+import '../controller/dashboard/dashboard_controller.dart';
 import '../controller/portfolio_controller.dart';
 
 class AppBindings extends Bindings {
@@ -57,7 +59,10 @@ class AppBindings extends Bindings {
       () => PortfolioController(getPortfolio: Get.find<GetPortfolio>()),
     );
 
-    Get.put(PresenceService(), permanent: true);
+    //Get.put(PresenceService(), permanent: true);
+    Get.put(LoginController());
+    Get.put(RegistrationController());
+    Get.put(DashboardController());
   }
 
   @override
